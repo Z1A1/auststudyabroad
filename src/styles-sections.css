@@ -59,7 +59,7 @@
   border: 1px solid var(--cedar); background: transparent; color: var(--cream);
 }
 .seg button[aria-checked='true'], .seg button[aria-selected='true'] { background: var(--cream); color: var(--espresso); border-color: var(--cream); }
-.jobs h3 { font-size: 22px; letter-spacing: -0.05px; margin-bottom: 6px; }
+.jobs h3 { font-size: 22px; line-height: 1.2; letter-spacing: -0.05px; margin-bottom: 6px; }
 .jobs > p { margin-bottom: 14px; font-size: 14px; }
 .jobs ul { list-style: none; margin: 0; padding: 0; display: grid; }
 .jobs li { border-top: 1px solid var(--walnut); padding: 12px 0; display: flex; gap: 12px; justify-content: space-between; align-items: flex-start; }
@@ -81,7 +81,7 @@
 /* Guides */
 .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--gap); }
 .guide { border: 1px solid var(--walnut); border-radius: var(--radius); padding: 18px 20px; display: grid; gap: 8px; align-content: start; }
-.guide h3 { font-size: 22px; letter-spacing: -0.05px; }
+.guide h3 { font-size: 22px; line-height: 1.2; letter-spacing: -0.05px; }
 .guide p { color: var(--driftwood); font-size: 14px; }
 .guide ul { margin: 4px 0 0; padding-left: 18px; font-size: 14px; display: grid; gap: 4px; }
 .checklist { list-style: none; margin: 0; padding: 0; display: grid; }
@@ -101,7 +101,7 @@
 .faq summary::-webkit-details-marker { display: none; }
 .plus { font-size: 22px; line-height: 1; transition: transform 0.2s; }
 .faq details[open] .plus { transform: rotate(45deg); }
-.faq p { padding: 0 0 18px; max-width: 760px; color: #4f4538; }
+.faq p { padding: 0 0 18px; max-width: 540px; color: #4f4538; }
 
 /* Templates */
 .tpl {
@@ -111,5 +111,5 @@
 
 /* Footer */
 .footer { background: var(--cocoa); padding: 32px 0 44px; color: var(--driftwood); font-size: 14px; }
-.footer p { max-width: 75ch; margin-bottom: 8px; }
+.footer p { max-width: 490px; margin-bottom: 8px; }
 .footer b { color: var(--cream); font-weight: 500; }

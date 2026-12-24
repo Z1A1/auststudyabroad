@@ -7,7 +7,7 @@ const WhyHero = () => (
       <div className="hero-copy">
         <h1>Why Austria? Low tuition, if the rest fits you.</h1>
         <p className="why-intro">
-          Austria’s public universities cost non-EU students about €1,453 a year. The savings you must show
+          Austria’s public universities cost non-EU students about €1,453&nbsp;a&nbsp;year. The savings you must show
           depend on your age, and German matters for work. Here is how it compares with Germany,
           the Netherlands and Ireland.
         </p>

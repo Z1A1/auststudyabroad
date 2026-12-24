@@ -1,4 +1,5 @@
 // Copy and figures for the "Why Austria" landing page.
+// \u00a0 is a non-breaking space: it keeps an amount and its unit on one line.
 // Every figure comes from the official source linked beside it. Recheck each January, when most amounts change.
 export const CHECKED = '23 December 2026';
 
@@ -30,9 +31,9 @@ export const SOURCES = {
 
 export const HERO_FACTS = [
   { label: 'Public university tuition, per year', value: '€1,453.44' },
-  { label: 'Funds to show, under 24', value: '€722.58 / month' },
-  { label: 'Funds to show, 24 and over', value: '€1,308.39 / month' },
-  { label: 'Job search after you graduate', value: '12 months' },
+  { label: 'Funds to show, under 24', value: '€722.58\u00a0/\u00a0month' },
+  { label: 'Funds to show, 24 and over', value: '€1,308.39\u00a0/\u00a0month' },
+  { label: 'Job search after you graduate', value: '12\u00a0months' },
 ];
 
 export const COMPARE_COLUMNS = ['Tuition, non-EU', 'Living funds to show', 'Work during term', 'Job search after graduating'];
@@ -40,50 +41,50 @@ export const COMPARE_COLUMNS = ['Tuition, non-EU', 'Living funds to show', 'Work
 // Each cell: [headline, detail, source key]
 export const COMPARE = [
   { country: 'Austria', cells: [
-    ['€1,453 a year', 'Public universities, €726.72 per semester', 'atFees'],
-    ['€8,671 or €15,701 a year', 'Under 24, or 24 and over. Rent above €386.43 a month and insurance are extra', 'atPermit'],
-    ['20 hours a week', 'Your employer needs a work permit for you', 'atPermit'],
-    ['12 months', 'By renewing your student permit', 'atGrad'],
+    ['€1,453\u00a0a\u00a0year', 'Public universities, €726.72\u00a0per\u00a0semester', 'atFees'],
+    ['€8,671 or €15,701\u00a0a\u00a0year', 'Under 24, or 24 and over. Rent above €386.43\u00a0a\u00a0month and insurance are extra', 'atPermit'],
+    ['20\u00a0hours a\u00a0week', 'Your employer needs a work permit for you', 'atPermit'],
+    ['12\u00a0months', 'By renewing your student permit', 'atGrad'],
   ] },
   { country: 'Germany', cells: [
     ['Usually none', 'State universities, with exceptions such as Baden-Württemberg and TUM', 'deFees'],
-    ['€11,904 a year', 'Usually in a blocked account', 'deFunds'],
-    ['140 full days a year', 'Up to four hours counts as half a day', 'deLaw'],
-    ['Up to 18 months', 'If you can support yourself', 'deLaw'],
+    ['€11,904\u00a0a\u00a0year', 'Usually in a blocked account', 'deFunds'],
+    ['140\u00a0full days a\u00a0year', 'Up to four hours counts as half a day', 'deLaw'],
+    ['Up to 18\u00a0months', 'If you can support yourself', 'deLaw'],
   ] },
   { country: 'Netherlands', cells: [
-    ['€12,000 to €30,000 a year', 'Average range for a master’s', 'nlFees'],
-    ['€13,569 a year', '€1,130.77 a month', 'nlFunds'],
-    ['16 hours a week', 'Or summer months only; work permit needed', 'nlWork'],
+    ['€12,000 to €30,000\u00a0a\u00a0year', 'Average range for a master’s', 'nlFees'],
+    ['€13,569\u00a0a\u00a0year', '€1,130.77\u00a0a\u00a0month', 'nlFunds'],
+    ['16\u00a0hours a\u00a0week', 'Or summer months only; work permit needed', 'nlWork'],
     ['1 year', 'Cannot be extended', 'nlGrad'],
   ] },
   { country: 'Ireland', cells: [
-    ['€9,000 to €30,000 a year', 'Postgraduate range at one university, UCC', 'ieFees'],
-    ['€10,000 a year', 'On top of course fees', 'ieFunds'],
-    ['20 hours a week', 'Full time in college holidays', 'ieStudy'],
-    ['Up to 24 months', 'After a master’s; 12 after an honours degree', 'ieStudy'],
+    ['€9,000 to €30,000\u00a0a\u00a0year', 'Postgraduate range at one university, UCC', 'ieFees'],
+    ['€10,000\u00a0a\u00a0year', 'On top of course fees', 'ieFunds'],
+    ['20\u00a0hours a\u00a0week', 'Full time in college holidays', 'ieStudy'],
+    ['Up to 24\u00a0months', 'After a master’s; 12 after an honours degree', 'ieStudy'],
   ] },
 ];
 
 export const STRENGTHS = [
   { figure: '€1,453', title: 'a year in public university tuition', body: 'A two-year master’s comes to about €2,900 in tuition. In the Netherlands, one year of a master’s averages €12,000 to €30,000.', source: 'atFees' },
-  { figure: '€8,671', title: 'to show for the year if you are under 24', body: 'That is the lowest base amount of the four countries here. From 24 it rises to €15,701, the highest. Rent above €386.43 a month and health insurance are added on top.', source: 'atPermit' },
+  { figure: '€8,671', title: 'to show for the year if you are under 24', body: 'That is the lowest base amount of the four countries here. From 24 it rises to €15,701, the highest. Rent above €386.43\u00a0a\u00a0month and health insurance are added on top.', source: 'atPermit' },
   { figure: 'No points', title: 'test for the graduate work permit', body: 'Find a job that matches your degree and pays the usual graduate salary, and you can apply for the Red-White-Red Card. There is no labour market test either.', source: 'atGrad' },
 ];
 
 export const TRADEOFFS = [
-  ['From 24, you need more savings than anywhere else here', 'You must show €1,308.39 a month for twelve months in advance. Rent above €386.43 a month and health insurance push the total up further.'],
+  ['From 24, you need more savings than anywhere else here', 'You must show €1,308.39\u00a0a\u00a0month for twelve months in advance. Rent above €386.43\u00a0a\u00a0month and health insurance push the total up further.'],
   ['Part-time work depends on your employer', 'The 20-hour limit is not automatic access to a job. Your employer has to get a work permit before you start, and many small employers have never done it.'],
   ['German decides which jobs you can get', 'You can study in English on some programmes, but most shops, cafés and offices work in German. Outside Vienna and Graz, plan on B1 for most local jobs.'],
-  ['You get 12 months to find work, not 18 or 24', 'Germany gives graduates up to 18 months, and Ireland up to 24 after a master’s. In Austria, start applying before your final semester ends.'],
+  ['You get 12\u00a0months to find work, not 18 or 24', 'Germany gives graduates up to 18\u00a0months, and Ireland up to 24 after a master’s. In Austria, start applying before your final semester ends.'],
 ];
 
 export const GERMANY = [
-  ['Tuition', 'Germany', 'Most state universities charge none. Check the exceptions: Baden-Württemberg charges €1,500 a semester, and TUM charges thousands.'],
-  ['Funds, under 24', 'Austria', 'About €3,200 less to show for the year, before rent. The gap closes if your rent is around €650 a month.'],
+  ['Tuition', 'Germany', 'Most state universities charge none. Check the exceptions: Baden-Württemberg charges €1,500\u00a0a\u00a0semester, and TUM charges thousands.'],
+  ['Funds, under 24', 'Austria', 'About €3,200 less to show for the year, before rent. The gap closes if your rent is around €650\u00a0a\u00a0month.'],
   ['Funds, 24 and over', 'Germany', 'At least €3,800 less to show for the year.'],
   ['Part-time work', 'Germany', 'No separate work permit within the 140-day limit.'],
-  ['Time to find a job', 'Germany', 'Up to 18 months, against 12 in Austria.'],
+  ['Time to find a job', 'Germany', 'Up to 18\u00a0months, against 12 in Austria.'],
 ];
 
 export const FIT = {
@@ -104,7 +105,7 @@ export const FIT = {
 export const QUESTIONS = [
   ['Is Austria cheaper than Germany?', 'Usually not on tuition. On the savings you need to show, it depends on your age: Austria’s base amount is lower if you are under 24 and higher if you are 24 or over. High rent raises the Austrian amount, so compare rents too.'],
   ['Can I pay for my studies by working part-time?', 'Do not plan on it. You need to show your living funds before you arrive, and a job depends on your German and on an employer willing to apply for the permit. Treat any income as a bonus.'],
-  ['Can I stay in Austria after I graduate?', 'You can renew your student permit for 12 months to look for work or start a business, as long as you can still support yourself and have health insurance. With a job offer at your qualification level, you can then apply for the Red-White-Red Card.'],
+  ['Can I stay in Austria after I graduate?', 'You can renew your student permit for 12\u00a0months to look for work or start a business, as long as you can still support yourself and have health insurance. With a job offer at your qualification level, you can then apply for the Red-White-Red Card.'],
   ['Will these amounts change?', 'Yes. The funds and tuition here are the latest we found, and many are 2026 amounts that are reset in January. Open the source beside each number before you apply.'],
 ];
 
