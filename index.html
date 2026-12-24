@@ -3,14 +3,22 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="What actually happens when a non-EU student moves to Leoben, Austria: permit timeline, proof of funds, housing traps, work and German." />
-    <title>Leoben Landing</title>
+    <meta name="description" content="Why study in Austria? Tuition, savings to show, work rights and job search time compared with Germany, the Netherlands and Ireland for non-EU students." />
+    <title>Why study in Austria? Compared for non-EU students</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Why study in Austria? An honest comparison" />
+    <meta property="og:description" content="Tuition, savings to show, work rights and job search time in Austria, Germany, the Netherlands and Ireland." />
+    <script>
+      // The guide used to live here. Send old shared links such as /#funds to its new address.
+      if (/^#(timeline|funds|work|guides|housing|templates)$/.test(location.hash)) location.replace('/guide.html' + location.hash);
+    </script>
+    <link rel="preload" as="image" href="/src/images/hero.webp" fetchpriority="high" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;1,700&display=swap" rel="stylesheet" />
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <script type="module" src="/src/landing.jsx"></script>
   </body>
 </html>

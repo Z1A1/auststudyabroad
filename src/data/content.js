@@ -3,6 +3,7 @@
 export const LAST_VERIFIED = '2026';
 
 export const NAV = [
+  { href: '/', label: 'Why Austria' },
   { href: '#timeline', label: 'Permit timeline' },
   { href: '#funds', label: 'Funds' },
   { href: '#work', label: 'Work' },

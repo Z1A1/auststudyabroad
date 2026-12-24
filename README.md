@@ -8,6 +8,10 @@ npm run dev      # http://localhost:5173
 npm run build    # outputs dist/
 ```
 
+## Pages
+- `/` (`index.html`, `src/landing.jsx`): the "Why Austria" landing page. Copy, figures and sources are in `src/data/whyAustria.js`. Recheck every figure each January and update `CHECKED`.
+- `/guide.html` (`src/main.jsx`): the Leoben guide. Old links such as `/#funds` redirect here from `index.html`.
+
 ## Structure
 - `src/data/` – all copy and figures (`content.js`, `templates.js`). Edit numbers here; `LAST_VERIFIED` shows in the footer.
 - `src/utils/calc.js` – pure timeline and funds maths (no React).
@@ -15,7 +19,7 @@ npm run build    # outputs dist/
 
 ## Assumptions and open decisions
 1. **Static site only.** Vite + React, no backend or database. `npm run build` produces plain files in `dist/` that any static host can serve.
-2. **Hero photo.** `src/images/hero.jpg` is a resized copy (2000px, about 0.5 MB) of `src/images/leyre-x5icsOgc7Lw-unsplash.jpg` (Vienna, by Leyre on Unsplash). It is credited in `Footer.jsx`.
+2. **Hero photo.** `src/images/hero.webp` is the served photo, compressed from `src/images/hero.jpg`, a resized copy (2000px high) of `src/images/leyre-x5icsOgc7Lw-unsplash.jpg` (Vienna, by Leyre on Unsplash). It is credited in `Footer.jsx`.
 3. **Font.** PP Neue Montreal needs a licence, so Inter substitutes (Design.md allows this).
 4. **No email sign-up.** It was removed because a static site has nowhere to store addresses. The checklist saves to the browser's localStorage only.
 5. **UI catalogue** (github.com/Danil0v3s/ui-catalogue): I didn't use it, because Design.md already sets the full style.
