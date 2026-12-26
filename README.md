@@ -6,10 +6,12 @@ React + Vite site built from `agents/agent.md`, styled per `agents/Design.md`, w
 npm install
 npm run dev      # http://localhost:5173
 npm run build    # outputs dist/
+npm test         # date check rules
 ```
 
 ## Pages
-- `/` (`index.html`, `src/landing.jsx`): the "Why Austria" landing page. Copy, figures and sources are in `src/data/whyAustria.js`. Recheck every figure each January and update `CHECKED`.
+- `/` (`index.html`, `src/landing.jsx`): the "Why Austria" landing page. Copy, figures and sources are in `src/data/whyAustria.js`; the universities are in `src/data/universities.js`. Recheck every figure each January and update `CHECKED`.
+- `/leoben.html`, `/tu-graz.html`, `/tu-wien.html`, `/uni-vienna.html`, `/jku-linz.html` (`src/university.jsx`): one inner page per university. Application dates move every year: update both `src/data/universities.js` and `src/data/applicationWindows.js`, which feeds the "Check your dates" section.
 - `/guide.html` (`src/main.jsx`): the Leoben guide. Old links such as `/#funds` redirect here from `index.html`.
 
 ## Structure

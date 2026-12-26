@@ -44,6 +44,19 @@ html { scroll-padding-top: 104px; } /* clears the ribbon tail, not just the bar 
 .source { font-size: 14px; color: var(--driftwood); text-underline-offset: 3px; }
 .source:hover { color: var(--amber); }
 
+.navlinks a[aria-current], .section-menu a[aria-current] { color: var(--amber); opacity: 1; }
+
+/* University inner pages */
+.uni-head { padding-top: 72px; padding-bottom: var(--section); display: grid; gap: 16px; justify-items: start; }
+.uni-head h1 { font-size: clamp(36px, 5.4vw, 60px); line-height: 1.05; letter-spacing: -0.6px; font-weight: 400; }
+.uni-head .uni-intro { max-width: 640px; font-size: 18px; }
+.uni-place { color: var(--amber); }
+.back { font-size: 14px; color: var(--driftwood); text-underline-offset: 3px; }
+.back:hover { color: var(--amber); }
+.programmes { margin: 0; padding: 0; list-style: none; columns: 2; column-gap: 36px; }
+.programmes li { padding: 10px 0; border-bottom: 1px solid var(--walnut); break-inside: avoid; }
+@media (max-width: 600px) { .programmes { columns: 1; } }
+
 /* Comparison table: scrolls inside its own box on small screens */
 .compare-scroll { overflow-x: auto; }
 .compare { width: 100%; min-width: 940px; border-collapse: collapse; font-size: 14px; text-align: left; }

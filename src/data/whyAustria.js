@@ -1,17 +1,27 @@
 // Copy and figures for the "Why Austria" landing page.
 // \u00a0 is a non-breaking space: it keeps an amount and its unit on one line.
 // Every figure comes from the official source linked beside it. Recheck each January, when most amounts change.
+import { UNIVERSITIES } from './universities.js';
+
 export const CHECKED = '23 December 2026';
 
-export const WHY_NAV = [
-  { href: '#compare', label: 'Compare' },
-  { href: '#strengths', label: 'Strengths' },
-  { href: '#tradeoffs', label: 'Trade-offs' },
-  { href: '#germany', label: 'Austria or Germany' },
-  { href: '#sources', label: 'Sources' },
-];
+export const WHY_NAV = UNIVERSITIES.map((u) => ({ href: `/${u.id}.html`, label: u.menu }));
 
 export const SOURCES = {
+  leobenProgrammes: ['Leoben: master’s programmes', 'https://www.unileoben.ac.at/en/studying/graduate-studies/'],
+  leobenDates: ['Leoben: dates and deadlines', 'https://ssc.unileoben.ac.at/en/dates-deadlines'],
+  leobenVfs: ['Leoben: competence check', 'https://ssc.unileoben.ac.at/en/international-students/competence-check-at-vfs-education-services'],
+  tuGrazProgrammes: ['TU Graz: master’s programmes', 'https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/overview-masters-degree-programmes'],
+  tuGrazCs: ['TU Graz: Computer Science admission', 'https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/registration-and-admission/admission-procedure/masters-degree-programme-computer-science'],
+  tuGrazDs: ['TU Graz: Data Science', 'https://www.tugraz.at/en/studying-and-teaching/degree-and-certificate-programmes/masters-degree-programmes/data-science'],
+  tuWienEnglish: ['TU Wien: English-taught master’s', 'https://www.tuwien.at/en/studies/studies/master-programmes/english-taught-masters-programmes'],
+  tuWienCalendar: ['TU Wien: academic calendar', 'https://www.tuwien.at/en/studies/admission/academic-calendar'],
+  uniViennaFinder: ['Uni Vienna: programme finder', 'https://studieren.univie.ac.at/en/find-your-degree-programme/degree-finder?studytype=3'],
+  uniViennaDates: ['Uni Vienna: deadlines', 'https://studieren.univie.ac.at/en/applying-for-a-programme/deadlines'],
+  jkuProgrammes: ['JKU: degree programmes', 'https://www.jku.at/en/degree-programs/academic-degree-programs/'],
+  jkuAi: ['JKU: Artificial Intelligence master’s', 'https://www.jku.at/en/degree-programs/types-of-degree-programs/masters-degree-programs/ma-artificial-intelligence/'],
+  jkuAdmission: ['JKU: master’s admission', 'https://www.jku.at/en/degree-programs/prospective-students/register-to-enroll/masters-degree-programs/'],
+  jkuFacts: ['JKU: facts and figures', 'https://www.jku.at/en/the-jku/about-us/facts-figures/'],
   atPermit: ['OeAD: student residence permit', 'https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme'],
   atFees: ['oesterreich.gv.at: university fees', 'https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/hochschulen/universitaet/Seite.160104'],
   atGrad: ['migration.gv.at: graduates', 'https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/graduates/index.html'],
